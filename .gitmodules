@@ -1,0 +1,15 @@
+[submodule "ibm-hackathon-2020-warehouse-management"]
+	path = ibm-hackathon-2020-warehouse-management
+	url = https://github.com/venkata-vazrala/ibm-hackathon-2020-warehouse-management.git
+[submodule "ibm-hackathon-2021-ai-farming"]
+	path = ibm-hackathon-2021-ai-farming
+	url = https://github.com/venkata-vazrala/ibm-hackathon-2021-ai-farming.git
+[submodule "sih-problem-statements"]
+	path = sih-problem-statements
+	url = https://github.com/venkata-vazrala/sih-problem-statements.git
+[submodule "alace-train-chatbot"]
+	path = alace-train-chatbot
+	url = https://github.com/venkata-vazrala/alace-train-chatbot.git
+[submodule "personal-expense-tracker"]
+	path = personal-expense-tracker
+	url = https://github.com/venkata-vazrala/personal-expense-tracker.git
